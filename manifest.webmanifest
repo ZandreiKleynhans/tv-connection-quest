@@ -1,0 +1,12 @@
+{
+  "name": "TV Connection Quest",
+  "short_name": "TV Quest",
+  "description": "Offline debugging adventure game",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0a1020",
+  "theme_color": "#101a2c",
+  "icons": [{"src":"icons/icon.svg","sizes":"any","type":"image/svg+xml","purpose":"any maskable"}]
+}
